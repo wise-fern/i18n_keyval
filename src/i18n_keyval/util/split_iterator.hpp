@@ -81,7 +81,7 @@ class split_iterator
 
   bool operator==(const split_iterator& rhs) const
   {
-    return _value == rhs._value && _from == rhs.from && _length == rhs.length;
+    return _value == rhs._value && _from == rhs._from && _length == rhs._length;
   }
 
   bool operator!=(const split_iterator& rhs) const
